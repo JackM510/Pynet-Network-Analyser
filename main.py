@@ -1,7 +1,7 @@
 from gui import dashboard
 
 def main():
-    print("Pynet Network Analyser starting...")
+    print("Pynet starting...")
     dashboard.launch()
 
 if __name__ == "__main__":
